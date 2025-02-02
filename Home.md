@@ -1,5 +1,1 @@
-TEST
-
-[Typhlosion](Typhlosion)
-
-[Typhlosion Hisuian](Typhlosion Hisuian)
+- [[Pokemon Learnsets]]
