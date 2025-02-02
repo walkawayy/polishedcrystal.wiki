@@ -10,4 +10,4 @@
 
 [Typhlosion](Typhlosion)
 
-[Typhlosion Hisuian](<Typhlosion Hisuian.md>)
+[Typhlosion Hisuian](Typhlosion Hisuian)
